@@ -2,7 +2,7 @@
 
 ## 🚀 Getting Started
 - [🏠 Home](Home)
-- [📦 Quick Start](📦-Quick-Start-Tutorial)
+- [📦 Quick Start](🎯-Quick-Start-Tutorial)
 - [⚙️ First Save Point](First-Save-Point)
 
 ## 📖 Core Features
