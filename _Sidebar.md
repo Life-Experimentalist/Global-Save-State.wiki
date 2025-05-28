@@ -3,24 +3,24 @@
 ## 🚀 Getting Started
 - [🏠 Home](Home)
 - [📦 Quick Start](🎯-Quick-Start-Tutorial)
-- [⚙️ First Save Point](First-Save-Point)
+- [⚙️ First Save Point](🎮-First-Save-Point)
 
 ## 📖 Core Features
-- [💾 Creating Saves](Creating-Save-Points)
-- [🔄 Restoring Saves](Restoring-Save-Points)
-- [⌨️ Shortcuts](Keyboard-Shortcuts)
+- [💾 Creating Saves](⚙️-Creating-Save-Points)
+- [🔄 Restoring Saves](🔄-Restoring-Save-Points)
+- [⌨️ Shortcuts](⌨️-Keyboard-Shortcuts)
 
 ## ⚙️ Configuration
-- [🛠️ Settings](Extension-Settings)
-- [📊 Large Projects](Large-Projects)
+- [🛠️ Settings](⚙️-Extension-Settings)
+- [📊 Large Projects](📊-Large-Projects)
 
 ## 🎯 Advanced
-- [🏆 Best Practices](Best-Practices)
-- [🎮 Gaming Workflows](Gaming-Workflows)
+- [🏆 Best Practices](🏆-Best-Practices)
+- [🎮 Gaming Workflows](🎮-Gaming-Workflows)
 
 ## 🆘 Help
-- [❓ FAQ](FAQ)
-- [🛠️ Troubleshooting](Troubleshooting)
+- [❓ FAQ](❓-Frequently-Asked-Questions)
+- [🛠️ Troubleshooting](🎮-Troubleshooting)
 
 ---
 
