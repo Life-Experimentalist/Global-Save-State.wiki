@@ -3,7 +3,7 @@
 ## 🚀 Getting Started
 - [🏠 Home](Home)
 - [📦 Quick Start](🎯-Quick-Start-Tutorial)
-- [⚙️ First Save Point](🎮-First-Save-Point)
+- [⚙️ First Save Point](🎮-Creating-Your-First-Save-Point)
 
 ## 📖 Core Features
 - [💾 Creating Saves](⚙️-Creating-Save-Points)
