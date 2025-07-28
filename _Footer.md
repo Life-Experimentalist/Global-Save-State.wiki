@@ -1,5 +1,3 @@
----
-
 ## 🎮 Global Save State Wiki
 
 **Made with ❤️ by **[VKrishna04](https://github.com/VKrishna04)** for fearless coding**
